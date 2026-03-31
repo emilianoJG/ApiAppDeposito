@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+out/
+
+# Maui
+*.apk
+*.aab
+*.keystore
+
+# NuGet
+*.nupkg
+packages/
+
+# Logs
+*.log
